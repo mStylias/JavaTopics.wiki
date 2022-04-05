@@ -72,7 +72,7 @@ that specify the visibility of each class attribute.
 In the example we have created a base class called Shape. The classes Triangle and Rectangle derive from Shape. All the shapes implement the IBasicShapeOperations interface since they all need to implement the described methods. However each class implements them in a unique way.
 For extra information check the comments in the example
 
-## Sources and more details:
+## Sources and more details
 Pros-Cons of each programming style: https://scoutapm.com/blog/functional-vs-procedural-vs-oop <br/>
 Object Oriented vs Procedural: https://www.geeksforgeeks.org/differences-between-procedural-and-object-oriented-programming/ <br/>
 Procedural vs Functional: https://study.com/academy/lesson/functional-programming-and-logic-programming.html#:~:text=Procedural%20programming%20uses%20a%20very,computation%20as%20a%20mathematical%20function. <br/>
